@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Thank You | Christmas 2026</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Caveat:wght@400;500;600&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ANIMATED BACKGROUND -->
+    <div id="snow-container"></div>
+    <div id="star-container"></div>
+
+    <!-- LANDING PAGE -->
+    <section id="welcome" class="screen">
+
+        <div class="postcard">
+
+            <div class="stamp">✦<br>2026</div>
+
+            <p class="eyebrow">
+                A SPECIAL CHRISTMAS GREETING
+            </p>
+
+            <div class="pine">❧ ❄ ❧</div>
+
+            <h1>
+                A Little Thank You,<br>
+                Before the Year Ends.
+            </h1>
+
+            <p class="subtitle">
+                To someone who made my year special.
+            </p>
+
+            <div class="ornament">✦ ❦ ✦</div>
+
+            <button onclick="showEnvelope()">
+                Read your letter →
+            </button>
+
+            <p class="postcard-bottom">
+                WRITTEN WITH GRATITUDE · DECEMBER 2026
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ENVELOPE PAGE -->
+    <section id="envelopePage" class="screen hidden">
+
+        <p class="handwritten">
+            A little something for you...
+        </p>
+
+        <h2>You've received a letter!</h2>
+
+        <div class="envelope-wrapper" onclick="openEnvelope()">
+
+            <div class="envelope" id="envelope">
+
+                <div class="letter-preview"></div>
+
+                <div class="envelope-back"></div>
+
+                <div class="envelope-flap"></div>
+
+                <div class="wax-seal">E</div>
+
+            </div>
+
+        </div>
+
+        <button id="openButton" onclick="openEnvelope()">
+            Open your envelope ✉
+        </button>
+
+        <p class="small-note">
+            A message written especially for you.
+        </p>
+
+    </section>
+
+    <!-- LETTER PAGE -->
+    <section id="letterPage" class="screen hidden">
+
+        <article class="letter">
+
+            <div class="letter-top">
+                <span>✦ A CHRISTMAS LETTER ✦</span>
+                <span>2026</span>
+            </div>
+
+            <div class="divider">❦</div>
+
+            <p class="letter-date">
+                December 2026
+            </p>
+
+            <h2>
+                Dear <span id="recipient">You</span>,
+            </h2>
+
+            <p id="typedMessage"></p>
+
+            <div class="typing-cursor" id="cursor"></div>
+
+            <button id="surpriseButton"
+                    class="hidden"
+                    onclick="showSurprise()">
+                One last thing... ♡
+            </button>
+
+            <div id="surprise" class="hidden">
+
+                <div class="divider">✧ ❦ ✧</div>
+
+                <h2 class="final-title">
+                    Merry Christmas!
+                </h2>
+
+                <p class="final-message">
+                    Thank you for being one of the
+                    beautiful parts of my 2026.
+                    <br><br>
+                    May we have more memories,
+                    laughter, and moments together.
+                </p>
+
+                <p class="signature">
+                    With gratitude,<br>
+                    Eugene
+                </p>
+
+                <p class="final-note">
+                    Until our next chapter. ♡
+                </p>
+
+                <div class="divider">❄ ✦ ❄</div>
+
+            </div>
+
+        </article>
+
+    </section>
+
+    <footer>
+        MADE WITH GRATITUDE · CHRISTMAS 2026
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
